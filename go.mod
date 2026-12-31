@@ -1,11 +1,10 @@
 module awsreport
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.27.0
 	github.com/aws/aws-sdk-go-v2/config v1.27.15
-	github.com/aws/aws-sdk-go-v2/service/cognitoidentity v1.23.11
 	github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider v1.38.3
 	github.com/aws/aws-sdk-go-v2/service/identitystore v1.23.9
 	github.com/aws/aws-sdk-go-v2/service/sso v1.20.8
@@ -42,7 +41,7 @@ require (
 	go.uber.org/multierr v1.9.0 // indirect
 	golang.org/x/exp v0.0.0-20230905200255-921286631fa9 // indirect
 	golang.org/x/sys v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
